@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-label="Clip thumbnail">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#020617"/><stop offset=".46" stop-color="#1d4ed8"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#g)"/>
+  <path d="M182 552c0-112 86-204 198-212 72-5 139 27 182 82M538 728c0 112-86 204-198 212-72 5-139-27-182-82" fill="none" stroke="#fff" stroke-width="38" stroke-linecap="round" opacity=".82"/>
+  <path d="M568 326l12 148-145-34M152 954l-12-148 145 34" fill="none" stroke="#22d3ee" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="1096" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="850">Content engines</text>
+  <text x="78" y="1170" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="850">need recovery</text>
+</svg>

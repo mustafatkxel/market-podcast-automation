@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Revenue Lab Notes logo">
+  <defs>
+    <linearGradient id="g" x1="32" x2="132" y1="28" y2="132">
+      <stop stop-color="#f59e0b"/>
+      <stop offset=".55" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="34" fill="#111006"/>
+  <path d="M40 108h80M48 94l24-26 18 17 28-36" fill="none" stroke="url(#g)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="94" r="7" fill="#f8fafc"/>
+  <circle cx="72" cy="68" r="7" fill="#f8fafc"/>
+  <circle cx="90" cy="85" r="7" fill="#f8fafc"/>
+  <circle cx="118" cy="49" r="7" fill="#f8fafc"/>
+</svg>

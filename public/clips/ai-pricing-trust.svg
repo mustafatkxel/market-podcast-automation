@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-label="Clip thumbnail">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0f172a"/><stop offset=".52" stop-color="#155e75"/><stop offset="1" stop-color="#831843"/></linearGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#g)"/>
+  <circle cx="560" cy="190" r="180" fill="#22d3ee" opacity=".22"/>
+  <circle cx="110" cy="1030" r="260" fill="#ec4899" opacity=".22"/>
+  <rect x="84" y="178" width="552" height="820" rx="52" fill="#020617" opacity=".52" stroke="#fff" stroke-opacity=".18"/>
+  <text x="86" y="1098" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="62" font-weight="850">Customers do</text>
+  <text x="86" y="1172" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="62" font-weight="850">not buy tokens</text>
+</svg>

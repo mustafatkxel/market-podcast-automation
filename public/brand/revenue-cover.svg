@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Revenue Lab Notes cover art">
+  <defs>
+    <radialGradient id="g" cx="72%" cy="24%" r="72%">
+      <stop stop-color="#f59e0b" stop-opacity=".65"/>
+      <stop offset=".45" stop-color="#064e3b" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#080a0f"/>
+    </radialGradient>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop stop-color="#f59e0b"/>
+      <stop offset=".55" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g)"/>
+  <path d="M160 458h780M212 400l172-158 118 104 212-258" fill="none" stroke="url(#l)" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity=".84"/>
+  <text x="92" y="620" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="800">Revenue Lab Notes</text>
+</svg>

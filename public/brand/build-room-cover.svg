@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="The Build Room cover art">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset=".45" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#082f49"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" x2="1">
+      <stop stop-color="#a78bfa"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#facc15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g)"/>
+  <g opacity=".45" stroke="#fff" stroke-width="1">
+    <path d="M0 144h1200M0 288h1200M0 432h1200M0 576h1200M240 0v720M480 0v720M720 0v720M960 0v720"/>
+  </g>
+  <rect x="690" y="116" width="336" height="360" rx="42" fill="#020617" opacity=".42" stroke="url(#s)" stroke-width="8"/>
+  <path d="M754 228h200M754 306h148M754 384h224" stroke="#f8fafc" stroke-width="22" stroke-linecap="round" opacity=".82"/>
+  <text x="92" y="620" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="800">The Build Room</text>
+</svg>
